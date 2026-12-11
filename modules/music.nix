@@ -159,6 +159,7 @@ in
     vaporizer2
     tamgamp.lv2
     tetraproc
+    tone3000
     uhhyou-plugins
     uhhyou-plugins-juce
     wolf-shaper

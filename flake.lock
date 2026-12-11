@@ -7,11 +7,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796144465,
-        "narHash": "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=",
+        "lastModified": 1796424812,
+        "narHash": "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=",
         "owner": "serokell",
         "repo": "deploy-rs",
-        "rev": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3",
+        "rev": "34e1c5895f8bfd00e2dfb12548c0041407dce717",
         "type": "github"
       },
       "original": {
@@ -80,11 +80,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796139414,
-        "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
+        "lastModified": 1796585350,
+        "narHash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
+        "rev": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
         "type": "github"
       },
       "original": {
@@ -111,11 +111,11 @@
     },
     "nixpkgs-glide": {
       "locked": {
-        "lastModified": 1796103752,
-        "narHash": "sha256-MK6+l6UF7sr04Z255aiTtQJPYojUeqavrQy5xWyaruQ=",
+        "lastModified": 1796717886,
+        "narHash": "sha256-FU9TeN4wBJKHxDesiYRmkZjW65x0ww6aAhHmHR8zb38=",
         "owner": "RobertCraigie",
         "repo": "nixpkgs",
-        "rev": "4ee3084a9f8c0c4200d9ae7e069da5302d828cd9",
+        "rev": "dafa6bf14780fdc53d7c7a90766b377d14060a83",
         "type": "github"
       },
       "original": {
@@ -156,11 +156,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "lastModified": 1796541329,
+        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -216,11 +216,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796267397,
-        "narHash": "sha256-YwqklSWK54OFKb9SXsNVZKNBmo6mVtK/SGEZIR/bsqM=",
+        "lastModified": 1796786169,
+        "narHash": "sha256-R4TYc3DL57bPZmEm/16TpUQSQvr4FvmdyXsVCx5WJBs=",
         "owner": "zackb",
         "repo": "tether",
-        "rev": "434292aca88c27fbbde9b1558aea8ec676fdfd27",
+        "rev": "0940fb7f94c1a8289ce79b748a1090f7ce80466c",
         "type": "github"
       },
       "original": {
